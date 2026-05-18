@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Computer Science Engineering Student · IEM Kolkata · Batch of 2027</b><br/>
-  <i>Building at the intersection of AI/ML, Cybersecurity & Full Stack Development</i>
+  <i>Building at the intersection of AI/ML & Full Stack Development</i>
 </p>
 
 <p align="center">
@@ -23,10 +23,10 @@
 
 - 🎓 B.Tech CST student at **Institute of Engineering and Management, Kolkata** (CGPA: 8.29)
 - 🤖 Passionate about **Machine Learning**, **Explainable AI**, and **Cybersecurity**
-- ☕ Currently exploring **Java Full Stack Development** and **Applied Cryptography**
+- ☕ Currently exploring **Java Full Stack Development** 
 - 🧩 Active member of the **GeeksForGeeks Student Chapter** at my college
 - 💡 Strong foundation in **DSA** — love solving algorithmic problems
-- 📍 Howrah, West Bengal, India
+- 📍 West Bengal, India
 
 ---
 
@@ -37,16 +37,13 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
 
 **AI / ML**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Random Forest](https://img.shields.io/badge/Random%20Forest-228B22?style=flat-square&logo=leaflet&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-FF6F61?style=flat-square&logo=python&logoColor=white)
 
