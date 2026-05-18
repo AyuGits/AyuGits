@@ -36,24 +36,38 @@
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **AI / ML**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Random Forest](https://img.shields.io/badge/Random%20Forest-228B22?style=flat-square&logo=leaflet&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-FF6F61?style=flat-square&logo=python&logoColor=white)
 
-**Tools & Concepts**
+**Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-6B4FBB?style=flat-square)
-![DSA](https://img.shields.io/badge/DSA-2D9CDB?style=flat-square)
-![DBMS](https://img.shields.io/badge/DBMS-00758F?style=flat-square)
-![OS](https://img.shields.io/badge/Operating%20Systems-555555?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![Swing](https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
+**Core CS**
+
+![Data Structures](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-2D9CDB?style=flat-square)
+![OOP](https://img.shields.io/badge/Object--Oriented%20Programming-6B4FBB?style=flat-square)
+![DBMS](https://img.shields.io/badge/DBMS-00758F?style=flat-square)
+![Operating Systems](https://img.shields.io/badge/Operating%20Systems-555555?style=flat-square)
+![Cryptography](https://img.shields.io/badge/Applied%20Cryptography-DC143C?style=flat-square)
+
+---
 ---
 
 ## 🚀 Featured Projects
